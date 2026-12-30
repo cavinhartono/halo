@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "title": "Kalkulator Konversi Suhu & BMI",
+    "category": "Tugas Dasar",
+    "year": "2025",
+    "description": "Latihan manipulasi DOM dan validasi input form menggunakan JavaScript murni tanpa library tambahan.",
+    "techStack": ["HTML5", "CSS3", "JavaScript"],
+    "demoUrl": "https://example.com",
+    "repoUrl": "https://github.com/username/kalkulator-dom"
+  },
+  {
+    "id": 2,
+    "title": "Landing Page Katalog Kedai Kopi",
+    "category": "Mini Project",
+    "year": "2025",
+    "description": "Slicing desain responsif menggunakan CSS Grid dan Flexbox dengan pendekatan mobile-first.",
+    "techStack": ["HTML5", "CSS Grid", "Responsive UI"],
+    "demoUrl": "https://example.com",
+    "repoUrl": "https://github.com/username/katalog-kopi"
+  },
+  {
+    "id": 3,
+    "title": "Aplikasi Pencatat Pengeluaran Harian",
+    "category": "Tugas JS",
+    "year": "2026",
+    "description": "Aplikasi manajemen kas sederhana dengan penyimpanan persisten di browser menggunakan LocalStorage.",
+    "techStack": ["JavaScript ES6", "LocalStorage", "CSS Variables"],
+    "demoUrl": "https://example.com",
+    "repoUrl": "https://github.com/username/expense-tracker"
+  },
+  {
+    "id": 4,
+    "title": "Pencari Profil & Repositori GitHub",
+    "category": "API Integration",
+    "year": "2026",
+    "description": "Mengambil data profil dan daftar repositori publik secara real-time menggunakan GitHub REST API dan Fetch.",
+    "techStack": ["Fetch API", "Async/Await", "JSON"],
+    "demoUrl": "https://example.com",
+    "repoUrl": "https://github.com/username/github-finder"
+  }
+]
